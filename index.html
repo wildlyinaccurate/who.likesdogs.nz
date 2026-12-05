@@ -37,17 +37,28 @@
                 transform: translateY(2px);
                 filter: saturate(150%);
             }
+
+            footer {
+                font-size: 0.8rem;
+                margin-top: 12rem;
+
+                a {
+                    color: #f67e7d;
+                }
+            }
         </style>
     </head>
 
     <body>
         <h1>Who Likes Dogs?</h1>
 
-        <button>I like dogs!</button>
+        <button type="button">I like dogs!</button>
+
+        <footer><a href="https://www.a11ypulse.com/">WCAG compliance checked by A11y Pulse</a></footer>
 
         <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.4.0/dist/confetti.browser.min.js"></script>
         <script>
-        (function() {
+        (() => {
             function randomInRange(min, max) {
                 return Math.random() * (max - min) + min;
             }
